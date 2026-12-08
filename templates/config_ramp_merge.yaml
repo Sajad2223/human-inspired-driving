@@ -1,0 +1,27 @@
+llm:
+  provider: 'openai'
+  model_name: 'gpt-3.5-turbo-1106'
+  temperature: 0.3
+  max_tokens: 1024
+  request_timeout: 60
+  OPENAI_KEY: 'sk-xxxxxxxxxxxxxxxxxxxx'
+
+environment:
+  vehicles_count: 20
+  duration: 70
+  vehicles_density: 2
+  show_trajectories: true
+  render_agent: true
+  lanes_count: 4
+  random_seed: 21
+
+scenario:
+  lanes_count: 4
+  has_on_ramp: true
+  log_headway_metrics: true
+  risk_time_headway: 3.0
+
+output:
+  results_video_dir: './results-video'
+  results_db_dir: './results-db'
+  run_name: 'highway_ramp'

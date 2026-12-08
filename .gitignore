@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+config.yaml
+results-*/
+*.db
+*.jsonl
+*.mp4
+PROJECT_STATE.md
+tmp/

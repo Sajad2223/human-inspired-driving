@@ -1,0 +1,34 @@
+llm:
+  provider: 'openai'  # options: 'openai' or 'azure'
+  model_name: 'gpt-3.5-turbo-1106'
+  temperature: 0
+  max_tokens: 1024
+  request_timeout: 60
+  # for 'openai'
+  OPENAI_KEY: ""
+  # for 'azure'
+  AZURE_MODEL: ""
+  AZURE_API_BASE: ""
+  AZURE_API_KEY: ""
+  AZURE_API_VERSION: '2023-03-15-preview'
+
+environment:
+  vehicles_count: 15
+  duration: 40
+  vehicles_density: 2
+  show_trajectories: true
+  render_agent: true
+  lanes_count: 4
+  target_speeds: [0, 4, 8, 12, 16, 20, 24, 28, 32]
+  random_seed: 42
+
+scenario:
+  lanes_count: 4
+  has_on_ramp: false
+  log_headway_metrics: true
+  risk_time_headway: 3.0
+
+output:
+  results_video_dir: './results-video'
+  results_db_dir: './results-db'
+  run_name: 'highwayv0'
